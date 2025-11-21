@@ -256,7 +256,6 @@
         )
     )
 )
-
 ;; Toggle auto-renew
 (define-public (toggle-auto-renew (subscription-id uint))
     (let (
