@@ -82,7 +82,6 @@
 )
 
 ;; Public Functions
-
 ;; Create a new recurring payment subscription
 (define-public (create-subscription 
     (recipient principal)
