@@ -192,7 +192,6 @@
         )
     )
 )
-
 ;; Cancel subscription
 (define-public (cancel-subscription (subscription-id uint))
     (let (
