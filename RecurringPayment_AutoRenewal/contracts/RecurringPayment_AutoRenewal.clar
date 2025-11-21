@@ -44,7 +44,6 @@
 (define-map authorized-pullers principal bool)
 
 ;; Private Functions
-
 ;; Calculate next payment block
 (define-private (calculate-next-payment (current-block uint) (interval uint))
     (+ current-block interval)
