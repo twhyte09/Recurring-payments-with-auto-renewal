@@ -278,7 +278,6 @@
         (ok (map-set authorized-pullers puller true))
     )
 )
-
 ;; Revoke payment puller
 (define-public (revoke-puller (puller principal))
     (begin
