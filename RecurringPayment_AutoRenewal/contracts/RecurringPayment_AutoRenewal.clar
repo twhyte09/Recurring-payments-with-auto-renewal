@@ -127,7 +127,6 @@
         )
     )
 )
-
 ;; Execute payment (can be called by subscriber or authorized puller)
 (define-public (execute-payment (subscriber principal) (subscription-id uint))
     (let (
