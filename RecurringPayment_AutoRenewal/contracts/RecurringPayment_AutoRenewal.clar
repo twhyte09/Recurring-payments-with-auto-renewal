@@ -285,7 +285,6 @@
         (ok (map-delete authorized-pullers puller))
     )
 )
-
 ;; Batch execute multiple payments (for automated pullers)
 (define-public (batch-execute-payments (payments (list 50 {subscriber: principal, subscription-id: uint})))
     (begin
