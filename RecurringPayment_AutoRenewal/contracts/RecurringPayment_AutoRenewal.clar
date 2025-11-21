@@ -238,7 +238,6 @@
         )
     )
 )
-
 ;; Update subscription amount
 (define-public (update-subscription-amount (subscription-id uint) (new-amount uint))
     (let (
