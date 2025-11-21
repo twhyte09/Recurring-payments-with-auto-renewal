@@ -210,7 +210,6 @@
         )
     )
 )
-
 ;; Reactivate subscription
 (define-public (reactivate-subscription (subscription-id uint))
     (let (
